@@ -1,11 +1,11 @@
 ### Hi, I'm @SlowlyFailingSchool
 
-I'm a student interested in game development, currently focusing on building strong fundamentals in Python and Java while working on small projects along the way.
+I'm a student interested in game development, currently building core programming habits and experimenting with game engines and small projects along the way.  
 
 #### Focus & Tools
-- **Current Focus:** Python, Java
-- **Also Working With:** C++, Git & GitHub
-- **Interest:** Game Development
+- **Programming:** Python, Java, C++
+- **Game Dev & Tools:** Unity, Ren'Py, Git & GitHub
+- **Languages:** English, Bahasa Indonesia
 
 #### Links & Contact
 - **LinkedIn:** https://www.linkedin.com/in/benyamin-maulana/
